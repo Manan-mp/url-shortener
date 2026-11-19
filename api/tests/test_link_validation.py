@@ -18,8 +18,3 @@ def test_accepts_plain_https_url() -> None:
 
     assert response.status_code == 201
     assert response.json()["long_url"] == "https://good.com"
-
-
-def test_ci_failure_drill() -> None:
-    """Temporary failure used to verify CI prevents the Docker build."""
-    assert False, "intentional CI verification failure"
