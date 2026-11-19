@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+.git
+.gitignore
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+tests/
+scripts/
+alembic/
+alembic.ini
+requirements-dev.txt
+*.md
+.DS_Store
