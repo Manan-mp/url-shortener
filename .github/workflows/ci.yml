@@ -33,8 +33,11 @@ jobs:
         working-directory: api
 
     env:
+      APP_ENV: staging
       PORT: "8000"
       DATABASE_URL: postgresql+psycopg://postgres:postgres@localhost:5432/url_shortener_test
+      JWT_SECRET: ci-only-secret-that-is-longer-than-thirty-two-characters
+      CORS_ORIGIN: http://localhost:3000
 
     steps:
       - name: Check out source
